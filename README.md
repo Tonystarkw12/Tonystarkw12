@@ -30,6 +30,7 @@
 <br/>
 <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript"/>
 <img src="https://img.shields.io/badge/Rust-DEA584?style=for-the-badge&logo=rust&logoColor=black" alt="Rust"/>
+<img src="https://img.shields.io/badge/Tauri-24C8D8?style=for-the-badge&logo=tauri&logoColor=white" alt="Tauri"/>
 <img src="https://img.shields.io/badge/C-A8B9CC?style=for-the-badge&logo=c&logoColor=black" alt="C"/>
 <img src="https://img.shields.io/badge/Bash-4EAA25?style=for-the-badge&logo=gnubash&logoColor=white" alt="Bash"/>
 <img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black" alt="Linux"/>
@@ -40,6 +41,20 @@
 <img src="https://img.shields.io/badge/Bun-FBF0DF?style=for-the-badge&logo=bun&logoColor=black" alt="Bun"/>
 <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git"/>
 </div>
+
+## 🌐 Websites & Profiles
+
+<div align="center">
+
+| | | |
+|---|---|---|
+| 🏠 [Homepage](https://zihang.201014.xyz/) | 📄 [CV](https://zihang.201014.xyz/cv/) | 🧪 [NMR Agent Portal](https://nmr.201014.xyz) |
+| 📊 [GraphPulse Viewer](https://graphpulse.201014.xyz) | 🤖 [NMRagent](https://nmragent.201014.xyz) | 🔁 [ccse Service](https://ccswitch.201014.xyz/) |
+| 🌌 [Xingling Novel Site](https://xingling.201014.xyz) | 💞 [AI Match](https://ailove.201014.xyz) | 📚 [Zhihu](https://www.zhihu.com/people/星灵技术) |
+
+</div>
+
+<sub>Also: [Google Scholar](https://scholar.google.com/citations?user=PS_CX0AAAAAJ) · [ModelScope](https://modelscope.cn/profile/tonykw12) · [Hugging Face](https://huggingface.co/tonykw12) · [CNB](https://cnb.cool/tonykw12) · [Bilibili](https://space.bilibili.com/492814737)</sub>
 
 ## 📊 GitHub Stats
 
