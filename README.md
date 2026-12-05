@@ -54,7 +54,9 @@
 
 </div>
 
-<sub>Also: [Google Scholar](https://scholar.google.com/citations?user=PS_CX0AAAAAJ) · [ModelScope](https://modelscope.cn/profile/tonykw12) · [Hugging Face](https://huggingface.co/tonykw12) · [CNB](https://cnb.cool/tonykw12) · [Bilibili](https://space.bilibili.com/492814737)</sub>
+<sub>Also: [Google Scholar](https://scholar.google.com/citations?user=PS_CX0AAAAAJ) · [ModelScope](https://modelscope.cn/profile/tonykw12) · [Hugging Face](https://huggingface.co/tonykw12) · [CNB](https://cnb.cool/tonykw12) · [Bilibili](https://space.bilibili.com/492814737) · 知乎/公众号/抖音/小红书：**星灵技术**（小红书号 325353692） · [知识星球](https://wx.zsxq.com/group/15554511181282)</sub>
+<br/>
+<sub>🤝 商务合作 QQ：1756212064 · 项目合作微信：Atoniatonystark</sub>
 
 ## 📊 GitHub Stats
 
