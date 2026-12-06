@@ -17,6 +17,7 @@
 - 🔬 Research: **fine-tuning LLMs to generate NMR pulse programs** (Bruker TopSpin)
 - 🧪 Building NMR tooling: pulse-program parsers, agents, simulation
 - ⚙️ Also into LLM apps, TypeScript / Bun, Nix & home-lab infra
+- 🏅 Step Thesis 计划入选 · ¥1000 token 奖金
 - 📬 Fastest way to reach me: GitHub issues
 
 ## 🛠️ Tech Stack
