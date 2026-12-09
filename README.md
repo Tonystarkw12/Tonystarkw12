@@ -2,7 +2,7 @@
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:1a1b26,50:7aa2f7,100:bb9af7&height=200&section=header&text=Tony&fontSize=70&fontColor=ffffff&animation=fadeIn&desc=NMR%20%C3%97%20AI%20%40%20Tsinghua%20University&descSize=18&descAlignY=66" alt="header"/>
 
 <div align="center">
-<a href="https://github.com/DenverCoder1/readme-typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=7AA2F7&center=true&vCenter=true&random=false&width=650&lines=PhD+%40+Tsinghua+University;Fine-tuning+LLMs+for+NMR+pulse+programs;Python+%C2%B7+PyTorch+%C2%B7+Spectroscopy+%C3%97+AI;Teaching+machines+to+read+Bruker+scripts" alt="typing"/></a>
+<a href="https://github.com/DenverCoder1/readme-typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=7AA2F7&center=true&vCenter=true&random=false&width=650&lines=PhD+%40+Tsinghua+University;Fine-tuning+LLMs+for+NMR+pulse+programs;Multi-Agent+Systems+%C2%B7+RAG+%C2%B7+Full-Stack;From+scientific+software+to+self-hosted+infra" alt="typing"/></a>
 </div>
 
 <div align="center">
@@ -13,35 +13,25 @@
 
 ## 🧬 About Me
 
-- 🎓 PhD candidate @ **Tsinghua University** — NMR × AI
+- 🎓 PhD candidate @ **Tsinghua University** — NMR × AI; B.S. from **SUSTech**
 - 🔬 Research: **fine-tuning LLMs to generate NMR pulse programs** (Bruker TopSpin)
-- 🧪 Building NMR tooling: pulse-program parsers, agents, simulation
-- ⚙️ Also into LLM apps, TypeScript / Bun, Nix & home-lab infra
-- 🏅 Step Thesis 计划入选 · ¥1000 token 奖金
-- 📬 Fastest way to reach me: GitHub issues
+- 🧪 Building NMR tooling: pulse-program parsers, multimodal agents, multi-tier NMRSIM benchmarks
+- 🤖 Agent engineering: **LangChain / LangGraph / RAG / MCP**, social-platform bots with **AstrBot**
+- 🕸️ Multi-agent collaboration: **Orca**, **Multica** — WeChat / QQ / Feishu / DingTalk / Xiaohongshu integration
+- ⚙️ Full-stack & infra: Python / TypeScript / Rust / Tauri, Docker / Linux / CI/CD, NAS & home lab
+- 🏅 1st Global College Students Life Science Challenge — **Excellence Award**
+- 🎁 Step Thesis 计划奖励升级（¥5000 token 额度） · Qoder Research Support Program（20,000 SOTA credits）
+- 📬 Fastest way to reach me: [Homepage](https://zihang.201014.xyz/) · [Email](mailto:zhou-zh23@mails.tsinghua.edu.cn)
 
-## 🛠️ Tech Stack
+## 🧠 Technical Focus
 
-<div align="center">
-<img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python"/>
-<img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white" alt="PyTorch"/>
-<img src="https://img.shields.io/badge/HuggingFace-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black" alt="HuggingFace"/>
-<img src="https://img.shields.io/badge/FastAPI-05938B?style=for-the-badge&logo=fastapi&logoColor=white" alt="FastAPI"/>
-<img src="https://img.shields.io/badge/CUDA-76B900?style=for-the-badge&logo=nvidia&logoColor=white" alt="CUDA"/>
-<br/>
-<img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript"/>
-<img src="https://img.shields.io/badge/Rust-DEA584?style=for-the-badge&logo=rust&logoColor=black" alt="Rust"/>
-<img src="https://img.shields.io/badge/Tauri-24C8D8?style=for-the-badge&logo=tauri&logoColor=white" alt="Tauri"/>
-<img src="https://img.shields.io/badge/C-A8B9CC?style=for-the-badge&logo=c&logoColor=black" alt="C"/>
-<img src="https://img.shields.io/badge/Bash-4EAA25?style=for-the-badge&logo=gnubash&logoColor=white" alt="Bash"/>
-<img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black" alt="Linux"/>
-<br/>
-<img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" alt="Docker"/>
-<img src="https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white" alt="GitHub Actions"/>
-<img src="https://img.shields.io/badge/Nix-5277C3?style=for-the-badge&logo=nixos&logoColor=white" alt="Nix"/>
-<img src="https://img.shields.io/badge/Bun-FBF0DF?style=for-the-badge&logo=bun&logoColor=black" alt="Bun"/>
-<img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git"/>
-</div>
+| Area | Stack & experience |
+|---|---|
+| **LLMs & alignment** | SFT · DPO · GRPO · RLHF · RLVR · LLaMA-Factory · ms-swift · multimodal & OPSD distillation |
+| **Agents & knowledge** | LangChain · LangGraph · RAG · MCP · Skills / CLI / Plugins · AstrBot · Orca · Multica |
+| **NMR × AI** | Pulse-program generation & parsing · NMRSIM validation · Lean 4 formal verification · scientific data engineering |
+| **Full-stack** | React · TypeScript · Rust / Tauri · FastAPI · Node.js · PostgreSQL / SQLite / Vector DB / Redis |
+| **Infrastructure** | Docker · Linux · GitHub Actions · CNB Pipelines · Nix · Kubernetes / Docker Swarm · NAS / HAOS |
 
 ## 🌐 Websites & Profiles
 
@@ -49,13 +39,14 @@
 
 | | | |
 |---|---|---|
-| 🏠 [Homepage](https://zihang.201014.xyz/) | 📄 [CV](https://zihang.201014.xyz/cv/) | 🧪 [NMR Agent Portal](https://nmr.201014.xyz) |
-| 📊 [GraphPulse Viewer](https://graphpulse.201014.xyz) | 🤖 [NMRagent](https://nmragent.201014.xyz) | 🔁 [ccse Service](https://ccswitch.201014.xyz/) |
-| 🌌 [Xingling Novel Site](https://xingling.201014.xyz) | 💞 [AI Match](https://ailove.201014.xyz) | 📚 [Zhihu](https://www.zhihu.com/people/星灵技术) |
+| 🏠 [Homepage](https://zihang.201014.xyz/) | 📄 [CV](https://zihang.201014.xyz/cv/) | 📝 [Blog](https://zihang.201014.xyz/year-archive/) |
+| 🗂️ [Projects](https://zihang.201014.xyz/portfolio/) | 🧪 [NMR Agent Portal](https://nmr.201014.xyz) | 📊 [GraphPulse Viewer](https://graphpulse.201014.xyz) |
+| 🤖 [NMRagent](https://nmragent.201014.xyz) | 🔁 [ccse Service](https://ccswitch.201014.xyz/) | 🌌 [Xingling Novel Site](https://xingling.201014.xyz) |
+| 💞 [AI Match](https://ailove.201014.xyz) | 📚 [Zhihu](https://www.zhihu.com/people/星灵技术) | 📕 小红书：**星灵技术**（ID 325353692） |
 
 </div>
 
-<sub>Also: [Google Scholar](https://scholar.google.com/citations?user=PS_CX0AAAAAJ) · [ModelScope](https://modelscope.cn/profile/tonykw12) · [Hugging Face](https://huggingface.co/tonykw12) · [CNB](https://cnb.cool/tonykw12) · [Bilibili](https://space.bilibili.com/492814737) · 知乎/公众号/抖音/小红书：**星灵技术**（小红书号 325353692） · [知识星球](https://wx.zsxq.com/group/15554511181282)</sub>
+<sub>Also: [Google Scholar](https://scholar.google.com/citations?user=PS_CX0AAAAAJ) · [ModelScope](https://modelscope.cn/profile/tonykw12) · [Hugging Face](https://huggingface.co/tonykw12) · [CNB](https://cnb.cool/tonykw12) · [Bilibili](https://space.bilibili.com/492814737) · 微信公众号 / 抖音：**星灵技术** · [知识星球](https://wx.zsxq.com/group/15554511181282)</sub>
 <br/>
 <sub>🤝 商务合作 QQ：1756212064 · 项目合作微信：Atoniatonystark</sub>
 
@@ -78,14 +69,20 @@
 
 ## 🕹️ Featured Projects
 
-| Repo | About |
+| Project | About |
 |---|---|
-| 🐍 [topspin_python](https://github.com/Tonystarkw12/topspin_python) | Python toolkit for Bruker TopSpin NMR scripting |
-| 🧪 [nmrsim](https://github.com/Tonystarkw12/nmrsim) | Lightweight NMR simulation: chemical exchange, spin coupling, multi-quantum coherence |
-| 🧬 [gdl-molecule](https://github.com/Tonystarkw12/gdl-molecule) | Molecular deep learning experiments |
-| 🔁 [cc-switch-enhanced](https://github.com/Tonystarkw12/cc-switch-enhanced) | One-line model-name switch across coding agents (aggregator-API friendly) |
-| 🌌 [xingling](https://github.com/Tonystarkw12/xingling) | Novel + web + game monorepo (TypeScript / Bun) |
-| 📅 [thu-meeting-booker](https://github.com/Tonystarkw12/thu-meeting-booker) | Tsinghua meeting-room auto-booking bot |
+| 🤖 [NMRagent](https://github.com/Tonystarkw12/NMRagent) · [Live](https://nmragent.201014.xyz) | Multimodal NMR assistant with **llmwiki + hybrid RAG (BM25 / vector) + JEV intent recognition** |
+| 🧬 [NMR Pulse Program AI](https://nmr.201014.xyz) | AI generation, evaluation, and NMRSIM validation for Bruker pulse programs |
+| 📊 [GraphPulse](https://github.com/Tonystarkw12/graphpulse) · [Viewer](https://graphpulse.201014.xyz) | TopSpin-style AST-driven pulse-sequence timeline visualization |
+| 🎯 [nmr-posttrain](https://github.com/Tonystarkw12/nmr-posttrain) · [evalpulse](https://github.com/Tonystarkw12/evalpulseprogram) | NMR LLM post-training (SFT + RL/GRPO) and multi-tier benchmark evaluation |
+| 🧩 [pp2ast](https://github.com/Tonystarkw12/pp2ast) · [topspincli](https://github.com/Tonystarkw12/topspincli) | Bruker parser / AST / LSP tooling plus TopSpin CLI automation |
+| 📐 [nmrlean](https://github.com/Tonystarkw12/nmr-ctp-lean) | Lean 4 formal verification for pulse-program phase cycles, gradients, and footers |
+| 🔬 [mts-langevin-evolve](https://github.com/Tonystarkw12/mts-langevin-evolve) | OpenEvolve MTS Langevin integrators + honest all-atom OpenMM transfer study |
+| 🧬 [competition](https://github.com/Tonystarkw12/competition) | Award-winning interpretable RNA energy model: Turner 2004 + motif-level neural correction |
+| 🧪 [molecular-dynamics-coursework](https://github.com/Tonystarkw12/molecular-dynamics-coursework) | Reproducible AMBER MD coursework with MAD2 / KRAS cases |
+| 🔌 [weknoraopenai](https://github.com/Tonystarkw12/weknoraopenai) · [pomapython](https://github.com/Tonystarkw12/pomapython) | OpenAI-compatible WeKnora gateway + Python Product Operator simulations |
+| 🔁 [ccse](https://github.com/Tonystarkw12/cc-switch-enhanced) · [Service](https://ccswitch.201014.xyz/) | Claude Code Switch Enhanced configuration manager |
+| 🌌 [xingling](https://github.com/Tonystarkw12/xingling) · [AIlove](https://github.com/Tonystarkw12/AIlove) | Sci-fi portal + game demo (online / gamepad; HarmonyOS / iOS / Android) + three-platform mini-programs |
 
 ## 🐍 Contribution Snake
 
