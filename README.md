@@ -21,6 +21,7 @@
 - ⚙️ Full-stack & infra: Python / TypeScript / Rust / Tauri, Docker / Linux / CI/CD, NAS & home lab
 - 🏅 1st Global College Students Life Science Challenge — **Excellence Award**
 - 🎁 Step Thesis 计划奖励升级（¥5000 token 额度） · Qoder Research Support Program（20,000 SOTA credits）
+- 🧪 [Alibaba 百慕大 / BermudaScope](https://platform.bermudascope.ai/)：项目申请成功，获 32 核 AMD EPYC 9T95 + 64 GB 内存容器沙箱及科研主智能体
 - 📬 Fastest way to reach me: [Homepage](https://zihang.201014.xyz/) · [Email](mailto:zhou-zh23@mails.tsinghua.edu.cn)
 
 ## 🧠 Technical Focus
