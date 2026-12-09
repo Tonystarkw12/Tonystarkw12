@@ -42,7 +42,7 @@
 | 🏠 [Homepage](https://zihang.201014.xyz/) | 📄 [CV](https://zihang.201014.xyz/cv/) | 📝 [Blog](https://zihang.201014.xyz/year-archive/) |
 | 🗂️ [Projects](https://zihang.201014.xyz/portfolio/) | 🧪 [NMR Agent Portal](https://nmr.201014.xyz) | 📊 [GraphPulse Viewer](https://graphpulse.201014.xyz) |
 | 🤖 [NMRagent](https://nmragent.201014.xyz) | 🔁 [ccse Service](https://ccswitch.201014.xyz/) | 🌌 [Xingling Novel Site](https://xingling.201014.xyz) |
-| 💞 [AI Match](https://ailove.201014.xyz) | 📚 [Zhihu](https://www.zhihu.com/people/星灵技术) | 📕 小红书：**星灵技术**（ID 325353692） |
+| 💞 [AI Match](https://ailove.201014.xyz) | 📚 [Zhihu](https://www.zhihu.com/people/tony-98-36-70) | 📕 小红书：**星灵技术**（ID 325353692） |
 
 </div>
 
